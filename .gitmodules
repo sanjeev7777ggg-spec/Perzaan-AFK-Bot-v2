@@ -1,0 +1,27 @@
+[submodule "JoltPhysics"]
+	path = JoltPhysics
+	url = https://github.com/jrouwe/JoltPhysics.git
+[submodule "material-maker"]
+	path = material-maker
+	url = https://github.com/RodZill4/material-maker.git
+[submodule "recastnavigation"]
+	path = recastnavigation
+	url = https://github.com/recastnavigation/recastnavigation.git
+[submodule "godot_voxel"]
+	path = godot_voxel
+	url = https://github.com/Zylann/godot_voxel.git
+[submodule "Effekseer"]
+	path = Effekseer
+	url = https://github.com/effekseer/Effekseer.git
+[submodule "tiled"]
+	path = tiled
+	url = https://github.com/mapeditor/tiled.git
+[submodule "limboai"]
+	path = limboai
+	url = https://github.com/limbonaut/limboai.git
+[submodule "godot-demo-projects"]
+	path = godot-demo-projects
+	url = https://github.com/godotengine/godot-demo-projects.git
+[submodule "phantom-camera"]
+	path = phantom-camera
+	url = https://github.com/ramokz/phantom-camera.git
